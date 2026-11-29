@@ -5,7 +5,7 @@
 - What is currently working:
   - Stack configuration for .NET 8 WPF application (net8.0-windows)
   - init.sh runs end-to-end: dotnet.exe restore (exit 0), dotnet.exe build --no-restore (exit 0, 0 warnings 0 errors), dotnet.exe run --no-build (exit 0)
-  - Delivery branch ready to merge: PR #1 (feat/interactive8-app-baseline -> main) open and mergeable, Verify workflow passing
+  - Merged: PR #1 squash-merged into main as 7d75295 (2026-11-29); Verify workflow passing on main; local checkout sits on main
 - What verification actually ran:
   - ./init.sh startup path verified; restore completed in 83ms; build elapsed 2.83s
   - Local dotnet.exe restore + dotnet.exe build --no-restore: SUCCESS (0 warnings, 0 errors)
@@ -36,7 +36,7 @@
 - Why it is next: feature_list.json marks it in_progress; memory addresses need verification against the live process
 - What counts as passing: Memory offsets verified via "Probe game" dashboard in a live save; evidence recorded in claude-progress.md and feature_list.json
 - What must not change during that step: Stack configuration and init.sh verification commands (do not alter VERIFY_CMD or run-on-linux assumptions)
-- After that: merge PR #1 (https://github.com/holdenmchneil-lgtm/interactive8/pull/1) once the feature work is ready
+- Starting point for feature work: main at 7d75295 (PR #1 squash-merged; https://github.com/holdenmchneil-lgtm/interactive8/pull/1)
 
 ## Commands
 

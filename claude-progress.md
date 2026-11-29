@@ -20,7 +20,7 @@ agents do not update it automatically.
 - Standard verification path: dotnet.exe build --no-restore
 - Current highest-priority unfinished feature: FF8 Memory Map
 - Current blocker: None
-- Open delivery branch: feat/interactive8-app-baseline (PR #1 -> main), Verify workflow passing
+- Mainline state: PR #1 squash-merged into main as 7d75295 (2026-11-29); Verify workflow passing on main; local checkout on main
 
 ## Session Log
 
@@ -56,7 +56,7 @@ agents do not update it automatically.
   - Local: dotnet.exe restore + dotnet.exe build --no-restore -> SUCCESS, 0 warnings, 0 errors
   - CI Verify workflow (windows-latest, .NET 8, ./init.sh): pass in 40s — https://github.com/holdenmchneil-lgtm/interactive8/actions/runs/46255782534/job/141323953304
 - Evidence captured: gh pr view #1 shows state OPEN, mergeable MERGEABLE, check "verify" COMPLETED/SUCCESS
-- Commits: e9d19c3 on feat/interactive8-app-baseline (PR #1)
+- Commits: e9d19c3 on feat/interactive8-app-baseline (PR #1); PR #1 squash-merged into main as 7d75295
 - Files or artifacts updated: claude-progress.md, session-handoff.md, feature_list.json
 - Known risk or unresolved issue: Memory addresses in Game\Ff8Addresses.cs remain UNVERIFIED; origin now carries both master (default branch) and main at the base commit 9ad3ffa
-- Next best step: Verify FF8 memory map offsets against a live FF8_EN.exe process ("Probe game" in a live save), then merge PR #1
+- Next best step: Verify FF8 memory map offsets against a live FF8_EN.exe process ("Probe game" in a live save) as the first feature work on main
