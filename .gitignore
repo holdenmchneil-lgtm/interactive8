@@ -3,6 +3,9 @@
 *.local.md
 *.jsonl
 
+# Windows ACL repair reports (local tooling, never commit)
+.acl-reports/
+
 # .NET build output
 bin/
 obj/
