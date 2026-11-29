@@ -4,6 +4,17 @@ This repository is designed for long-running coding-agent work. The goal is not
 to maximize raw code output. The goal is to leave the repo in a state where the
 next session can continue without guessing.
 
+## Platform Note
+
+**This is a Windows-only .NET 8 WPF application.** The project lives on `C:\`
+(Windows filesystem) and must build with the Windows .NET SDK (`dotnet.exe`).
+It uses `ReadProcessMemory`/`WriteProcessMemory` via P/Invoke to `kernel32.dll`
+and targets `net8.0-windows`. Do not attempt to build or run on Linux.
+
+- From WSL: use `dotnet.exe` (Windows SDK) — `dotnet` command works via WSL interop
+- From Git Bash: use `dotnet.exe` directly
+- CI runs on `windows-latest` GitHub Actions runner
+
 ## New Project Setup
 
 Applies when STACK.md does not exist. Skip it in the project-template folder.

@@ -5,10 +5,10 @@ set -euo pipefail
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$ROOT_DIR"
 
-# Each project must replace these commands.
-INSTALL_CMD=(true)
-VERIFY_CMD=(false)
-START_CMD=(true)
+# Windows .NET SDK commands (works from WSL or Git Bash via dotnet.exe)
+INSTALL_CMD=(dotnet.exe restore)
+VERIFY_CMD=(dotnet.exe build --no-restore)
+START_CMD=(dotnet.exe run --no-build)
 
 echo "==> Working directory: $PWD"
 echo "==> Syncing dependencies"

@@ -2,3 +2,9 @@
 .env.*
 *.local.md
 *.jsonl
+
+# .NET build output
+bin/
+obj/
+.vs/
+*.user
