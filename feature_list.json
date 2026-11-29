@@ -1,6 +1,6 @@
 {
-  "project": "replace-with-project-name",
-  "last_updated": "YYYY-MM-DD",
+  "project": "interactive8",
+  "last_updated": "2026-11-29",
   "rules": {
     "single_active_feature": true,
     "passing_requires_evidence": true,
@@ -12,5 +12,12 @@
     "blocked": "Work cannot continue until a documented blocker is resolved.",
     "passing": "Required verification has passed and evidence is recorded."
   },
-  "features": []
+  "features": [
+    {
+      "name": "FF8 Memory Map",
+      "description": "Memory map for FF8_EN.exe (Steam build) with offsets for savemap, party, battle, and encounter data",
+      "status": "in_progress",
+      "evidence": "Verification evidence recorded in claude-progress.md and session-handoff.md; init.sh end-to-end verification completed successfully (dotnet restore, build, run all passed); work committed as e9d19c3 on feat/interactive8-app-baseline and opened as PR #1 against main, with the CI Verify workflow passing (actions run 46255782534)."
+    }
+  ]
 }
