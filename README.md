@@ -10,7 +10,7 @@ types `!givegil 500` in chat, and the gil actually lands in the save.
 
 ---
 
-## NGRAD Quickstart Guide
+## NGRAT Quickstart Guide
 
 *Not gonna read all that? Fair enough. Here's the whole thing, start to stream, in seven steps.*
 
